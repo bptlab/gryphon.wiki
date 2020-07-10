@@ -1,4 +1,4 @@
-<h1><a id="Gryphon__Developer_Documentation_0"></a>Gryphon - Developer Docuentation</h1>
+<h1><a id="Gryphon__Developer_Documentation_0"></a>Gryphon - Developer Documentation</h1>
 <p>Gryphon is a tool that allows it to model scenario for fragment based case management. Gryphon uses an HTTP-Server that delivers an frontend that can be used to model scenarios and a Rest-API to access them. The provided API that is also used by the frontend allows it to store and load scenarios from the server and to run validation algorithms that check certain parts of the scenarios.</p>
 <h2><a id="Components_4"></a>Components</h2>
 <p>The code base of Gryphon consists of 2 parts. The frontend and the backend. Both tools are written in Javascript, the frontend uses HTML5 to display the user-interface. The 2D-Modeller is provided by the bpmn-js library that allows it to deploy an BPMN-editor easily. bpmn-js was extended by the developers to add features needed for the Chimera/Unicorn/Gryphon platform. The framework used to structure
